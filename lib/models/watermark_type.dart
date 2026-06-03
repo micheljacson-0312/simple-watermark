@@ -1,0 +1,1 @@
+enum WatermarkType { text, image }

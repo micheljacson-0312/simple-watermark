@@ -1,0 +1,6 @@
+Analyzing app...
+
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/preview_screen.dart:24:52 • deprecated_member_use
+warning • Unused import: 'package:permission_handler/permission_handler.dart' • lib/services/photo_selection_service.dart:3:8 • unused_import
+
+2 issues found. (ran in 2.3s)

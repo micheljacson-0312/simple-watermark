@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 import 'providers/watermark_provider.dart';
 import 'providers/theme_provider.dart';
 import 'providers/selected_photos_provider.dart';
+import 'providers/watermark_settings_provider.dart';
 import 'screens/home_screen.dart';
 import 'screens/watermark_settings_screen.dart';
 import 'screens/preview_screen.dart';
@@ -17,6 +18,7 @@ void main() {
         ChangeNotifierProvider(create: (_) => WatermarkProvider()),
         ChangeNotifierProvider(create: (_) => ThemeProvider()),
         ChangeNotifierProvider(create: (_) => SelectedPhotosProvider()),
+        ChangeNotifierProvider(create: (_) => WatermarkSettingsProvider()),
       ],
       child: const SimpleWatermarkApp(),
     ),

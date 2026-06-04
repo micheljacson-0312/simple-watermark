@@ -1,14 +1,16 @@
 import 'package:flutter/material.dart';
 import 'watermark_type.dart';
+import 'watermark_position.dart';
 
 class WatermarkConfig {
   final WatermarkType type;
   final String? text;
   final String? imagePath;
   final double opacity;
-  final double size;
-  final Color color;
-  final Offset position;
+  final double fontSize;
+  final Color textColor;
+  final Color backgroundColor;
+  final WatermarkPosition position;
   final double rotation;
 
   WatermarkConfig({
@@ -16,9 +18,10 @@ class WatermarkConfig {
     this.text,
     this.imagePath,
     this.opacity = 1.0,
-    this.size = 20.0,
-    this.color = Colors.white,
-    this.position = Offset.zero,
+    this.fontSize = 20.0,
+    this.textColor = Colors.white,
+    this.backgroundColor = Colors.transparent,
+    this.position = WatermarkPosition.center,
     this.rotation = 0.0,
   });
 
@@ -27,9 +30,10 @@ class WatermarkConfig {
     String? text,
     String? imagePath,
     double? opacity,
-    double? size,
-    Color? color,
-    Offset? position,
+    double? fontSize,
+    Color? textColor,
+    Color? backgroundColor,
+    WatermarkPosition? position,
     double? rotation,
   }) {
     return WatermarkConfig(
@@ -37,8 +41,9 @@ class WatermarkConfig {
       text: text ?? this.text,
       imagePath: imagePath ?? this.imagePath,
       opacity: opacity ?? this.opacity,
-      size: size ?? this.size,
-      color: color ?? this.color,
+      fontSize: fontSize ?? this.fontSize,
+      textColor: textColor ?? this.textColor,
+      backgroundColor: backgroundColor ?? this.backgroundColor,
       position: position ?? this.position,
       rotation: rotation ?? this.rotation,
     );
